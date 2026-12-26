@@ -1,0 +1,10 @@
+# Section 2: the five data files
+# Copied verbatim from the output of Hidden_Dividend_Errors.ipynb
+
+SP500_const: source = yahoo, downloaded 2016-01-03
+DJ_const: source = yahoo, downloaded 2016-01-03
+V2016 (Dow 30)     30 stocks, 1990-01-02 to 2015-12-31
+V2016 (S&P 500)   505 stocks, 1990-01-02 to 2015-12-31
+V2018              20 stocks, 1990-01-02 to 2018-04-11
+V2022              20 stocks, 1990-01-02 to 2022-12-28
+V2026             504 stocks, 2015-01-02 to 2026-12-24

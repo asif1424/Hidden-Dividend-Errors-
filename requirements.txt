@@ -1,0 +1,9 @@
+numpy
+pandas
+scipy
+matplotlib
+requests
+rdata
+lightgbm
+scikit-learn
+jupyter

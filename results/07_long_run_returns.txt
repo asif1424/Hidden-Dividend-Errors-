@@ -1,0 +1,26 @@
+# Section 7: long-run returns (table 8)
+# Copied verbatim from the output of Hidden_Dividend_Errors.ipynb
+
+Equal-weight portfolio from each start year to April 2018
+
+     Stocks V2018 (% a year) Repaired (% a year) Overstated by Worst stock  \
+1993     12        18.902035           16.799378      2.102657        AAPL   
+2000     13        13.879873            13.61229      0.267583        AAPL   
+2005     13        12.759774           12.541825      0.217949        AAPL   
+2010     14        14.986993           14.546663       0.44033        AAPL   
+
+     Its error  
+1993  6.537788  
+2000  1.891217  
+2005     2.801  
+2010  4.260425
+
+           AAPL    GE   AMD   WMT   BAC     T    XOM   RRC    BBY    PFE  \
+V2018     26.37  9.02  0.43  8.72  9.37  7.97  12.56  7.76  18.11  14.85   
+Repaired  19.83  5.33  0.43  8.55  6.30  7.21   9.66  7.65  18.21  10.46   
+
+            JPM   SBUX  Equal weight  
+V2018     13.91  21.05          18.9  
+Repaired  12.13  20.68          16.8
+
+Overstatement from 1993: 2.10 points a year. Leaving out one stock at a time: 1.68 to 2.30

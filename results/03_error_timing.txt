@@ -1,0 +1,23 @@
+# Section 4: unique errors and their timing (table 4)
+# Copied verbatim from the output of Hidden_Dividend_Errors.ipynb
+
+Unique errors in V2018: 390 in 94,993 checked stock-days
+
+      Last split Errors before it Last such error Errors after it
+AAPL  2014-06-09               32      2014-05-08               0
+BAC   2004-08-30               58      2004-06-02               0
+GE    2000-05-08               41      2000-03-06               0
+JPM   2000-06-12               42      2000-04-04               0
+MA    2014-01-22               30      2014-01-07               0
+PFE   1999-07-01               38      1999-05-05               1
+SBUX  2015-04-09               20      2015-02-03               0
+T     1998-03-20               33      1998-01-07               3
+WMT   1999-04-20               36      1999-03-17               0
+XOM   2001-07-19               47      2001-05-10               0
+
+Prediction 1: 377 errors before the last split, 4 after it
+Prediction 2: stocks outside the split table
+
+               GOOG   FB  AMZN   AMD    GM   RRC   BBY
+Days compared   445  910  5259  7124  1859  6368  7124
+Errors            1    0     0     0     0     4     4

@@ -1,0 +1,40 @@
+# Section 4: size of the errors and rule comparison (tables 5 and 6)
+# Copied verbatim from the output of Hidden_Dividend_Errors.ipynb
+
+   Stock       Split  Ratio  Error before (%)  Error after (%)  \
+0    BAC  1997-02-28      2              2.10             0.56   
+1     GE  1994-05-16      2              7.75             3.87   
+2     GE  1997-05-12      2              2.56             0.79   
+3    JPM  1998-06-15      2              1.11             0.25   
+4    PFE  1991-04-01      2             20.89             5.92   
+5    PFE  1995-07-03      2              7.29             2.30   
+6    PFE  1997-07-01      2              1.83             0.47   
+7      T  1993-05-26      2              3.16             0.97   
+8    WMT  1990-07-09      2              0.94             0.35   
+9    WMT  1993-02-26      2              0.29             0.13   
+10   XOM  1997-04-14      2              2.82             0.67   
+
+    Predicted before (%)  Yield before (%)  Yield after (%)  
+0                   1.69              0.69             0.56  
+1                   8.72              0.67             0.75  
+2                   1.99              0.50             0.39  
+3                   1.02              0.55             0.51  
+4                  12.80              0.81             0.52  
+5                   5.14              0.64             0.45  
+6                   1.18              0.36             0.23  
+7                   2.95              1.03             0.96  
+8                   0.81              0.13             0.12  
+9                   0.38              0.10             0.13  
+10                  2.03              0.92             0.67
+
+Average fall at a split: error x3.22, implied yield x1.19
+
+                         Typical miss (log RMSE)  Average bias (log)  \
+Formula                                    0.287               0.180   
+Multiply by split ratio                    0.531               0.477   
+No change                                  1.193               1.170   
+
+                         Closest rule (of 11 splits)  
+Formula                                          9.0  
+Multiply by split ratio                          2.0  
+No change                                        0.0

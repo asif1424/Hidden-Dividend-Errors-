@@ -1,0 +1,67 @@
+# Section 11: data-version error bar (table 12)
+# Copied verbatim from the output of Hidden_Dividend_Errors.ipynb
+
+                                                           Sharpe  \
+Dividend errors, 1996-2018       Equal weight (long only)   0.939   
+                                 Momentum 12-1              0.411   
+                                 Reversal 1m               -0.130   
+                                 Low volatility            -0.569   
+                                 Ridge                      0.350   
+                                 LightGBM                   0.591   
+                                 Neural net                 0.383   
+Download date, scale-free        Ridge                      0.692   
+                                 LightGBM                   0.666   
+Download date, with price levels Ridge                      0.796   
+                                 LightGBM                   0.665   
+
+                                                           Sampling error  \
+Dividend errors, 1996-2018       Equal weight (long only)           0.213   
+                                 Momentum 12-1                      0.230   
+                                 Reversal 1m                        0.215   
+                                 Low volatility                     0.200   
+                                 Ridge                              0.211   
+                                 LightGBM                           0.215   
+                                 Neural net                         0.201   
+Download date, scale-free        Ridge                              0.541   
+                                 LightGBM                           0.480   
+Download date, with price levels Ridge                              0.580   
+                                 LightGBM                           0.465   
+
+                                                           Seed error  \
+Dividend errors, 1996-2018       Equal weight (long only)       0.000   
+                                 Momentum 12-1                  0.000   
+                                 Reversal 1m                    0.000   
+                                 Low volatility                 0.000   
+                                 Ridge                          0.000   
+                                 LightGBM                       0.054   
+                                 Neural net                     0.186   
+Download date, scale-free        Ridge                          0.000   
+                                 LightGBM                       0.080   
+Download date, with price levels Ridge                          0.000   
+                                 LightGBM                       0.111   
+
+                                                           Version error  \
+Dividend errors, 1996-2018       Equal weight (long only)          0.020   
+                                 Momentum 12-1                     0.023   
+                                 Reversal 1m                       0.003   
+                                 Low volatility                    0.012   
+                                 Ridge                             0.039   
+                                 LightGBM                          0.104   
+                                 Neural net                        0.016   
+Download date, scale-free        Ridge                             0.000   
+                                 LightGBM                          0.000   
+Download date, with price levels Ridge                             0.015   
+                                 LightGBM                          0.030   
+
+                                                           Version / sampling  
+Dividend errors, 1996-2018       Equal weight (long only)               0.093  
+                                 Momentum 12-1                          0.098  
+                                 Reversal 1m                            0.014  
+                                 Low volatility                         0.059  
+                                 Ridge                                  0.185  
+                                 LightGBM                               0.483  
+                                 Neural net                             0.077  
+Download date, scale-free        Ridge                                  0.000  
+                                 LightGBM                               0.000  
+Download date, with price levels Ridge                                  0.025  
+                                 LightGBM                               0.064

@@ -1,0 +1,22 @@
+# Section 8: differences by period (table D1)
+# Copied verbatim from the output of Hidden_Dividend_Errors.ipynb
+
+Period                               1996-2000             2001-2008  \
+Strategy                                                               
+Equal weight (long only)  +0.07 [+0.04, +0.13]  +0.01 [+0.01, +0.01]   
+Momentum 12-1             +0.02 [-0.05, +0.10]  +0.02 [-0.00, +0.04]   
+Reversal 1m               +0.02 [-0.04, +0.09]  -0.02 [-0.05, +0.01]   
+Low volatility            +0.07 [+0.04, +0.12]  +0.00 [-0.01, +0.01]   
+Ridge                     -0.01 [-0.31, +0.26]  -0.14 [-0.38, +0.10]   
+LightGBM                  -0.44 [-0.98, +0.04]  -0.08 [-0.37, +0.20]   
+Neural net                -0.13 [-0.41, +0.14]  -0.04 [-0.25, +0.12]   
+
+Period                               2009-2018  
+Strategy                                        
+Equal weight (long only)  +0.02 [+0.01, +0.03]  
+Momentum 12-1             +0.06 [+0.02, +0.11]  
+Reversal 1m               -0.01 [-0.06, +0.02]  
+Low volatility            -0.02 [-0.04, +0.00]  
+Ridge                     +0.00 [-0.09, +0.09]  
+LightGBM                  +0.03 [-0.20, +0.28]  
+Neural net                +0.07 [-0.04, +0.17]

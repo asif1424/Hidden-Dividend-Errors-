@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Hidden Dividend Errors in Public Stock Data: When Does the Data Version Change the Answer?"
+authors:
+  - family-names: Rahaman
+    given-names: Asifur
+    orcid: "https://orcid.org/0009-0005-0653-7970"
+    affiliation: "WorldQuant University"
+repository-code: "https://github.com/asif1424/Hidden-Dividend-Errors-"
+license: MIT
+date-released: 2026-12-26
+keywords:
+  - data quality
+  - data vintage
+  - dividend adjustment
+  - stock splits
+  - replication
+  - backtesting
+  - machine learning

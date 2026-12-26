@@ -1,0 +1,8 @@
+# Section 6: repair
+# Copied verbatim from the output of Hidden_Dividend_Errors.ipynb
+
+15 stocks: AAPL, AMZN, GE, AMD, WMT, BAC, GM, T, XOM, RRC, BBY, MA, PFE, JPM, SBUX
+Stock-days changed: 389 of 94,211
+Repaired against V2016 (Dow 30): 0 disagreements left
+Repaired against V2016 (S&P 500): 1 disagreements left
+Repaired against V2022: 1 disagreements left

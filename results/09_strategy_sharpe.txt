@@ -1,0 +1,24 @@
+# Section 8: Sharpe ratios of strategies (table 10)
+# Copied verbatim from the output of Hidden_Dividend_Errors.ipynb
+
+Sharpe ratios, 1121 five-day periods, 1996-01-02 to 2018-04-02
+
+                          V2018  Repaired  Error effect  95% low  95% high  \
+Strategy                                                                     
+Equal weight (long only)  0.968     0.939         0.028    0.017     0.043   
+Momentum 12-1             0.443     0.411         0.032    0.006     0.058   
+Reversal 1m              -0.134    -0.130        -0.004   -0.028     0.020   
+Low volatility           -0.552    -0.569         0.017   -0.000     0.035   
+Ridge                     0.295     0.350        -0.055   -0.179     0.071   
+LightGBM                  0.444     0.591        -0.147   -0.355     0.041   
+Neural net                0.361     0.383        -0.022   -0.130     0.080   
+
+                              p  p (Holm)  Rounding effect  
+Strategy                                                    
+Equal weight (long only)  0.000     0.004            0.000  
+Momentum 12-1             0.016     0.099           -0.000  
+Reversal 1m               0.728     1.000           -0.001  
+Low volatility            0.063     0.315            0.005  
+Ridge                     0.378     1.000           -0.001  
+LightGBM                  0.142     0.566            0.058  
+Neural net                0.682     1.000            0.006

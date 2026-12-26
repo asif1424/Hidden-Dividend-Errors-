@@ -1,0 +1,19 @@
+# Section 10: planted errors (table D2)
+# Copied verbatim from the output of Hidden_Dividend_Errors.ipynb
+
+Average change against clean data
+
+q                                  0.10   0.25   0.50
+Result                         k                     
+Equal-weight return (% a year) 0 -0.188 -0.463 -0.926
+                               2  0.195  0.483  0.951
+                               4  0.618  1.561  2.972
+                               8  1.475  3.634  7.127
+Low-volatility Sharpe          0 -0.001 -0.007 -0.012
+                               2  0.002  0.007  0.014
+                               4  0.000  0.005  0.022
+                               8 -0.043 -0.084 -0.109
+Momentum Sharpe                0  0.008  0.018  0.041
+                               2 -0.003 -0.006 -0.020
+                               4  0.016  0.043  0.031
+                               8  0.144  0.342  0.496
